@@ -44,6 +44,7 @@ import { data as federalSpendingGeorgia } from './content/federalSpendingGeorgia
 import { data as federalSpendingNorthCarolina } from './content/federalSpendingNorthCarolina';
 import { data as federalSpendingMichigan } from './content/federalSpendingMichigan';
 import { data as federalSpendingWashington } from './content/federalSpendingWashington';
+import { data as federalSpendingMassachusetts } from './content/federalSpendingMassachusetts';
 
 export const BLOG_ARTICLES: ArticleData[] = [
   usDebtInterestVsDefenseSpending,
@@ -83,6 +84,7 @@ export const BLOG_ARTICLES: ArticleData[] = [
   federalSpendingNorthCarolina,
   federalSpendingMichigan,
   federalSpendingWashington,
+  federalSpendingMassachusetts,
 ];
 
 export function getArticleBySlug(slug: string): ArticleData | undefined {
