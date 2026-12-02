@@ -68,25 +68,18 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark">
       <head>
-        {/* Mediavine Journey — sitewide, loads on every page. Separate from
-            ADS_ENABLED (old AdSense/Bauval ads stay off); this is the site's
-            current ad provider. Added 2026-11-11. */}
-        <script
-          type="text/javascript"
-          async
-          data-noptimize="1"
-          data-cfasync="false"
-          src="https://scripts.scriptwrapper.com/tags/f71bf1a7-cec3-4650-97e1-46745d3ff14f.js"
-        ></script>
-        {/* Google AdSense Header Script & Account Verification — disabled while ADS_ENABLED is false */}
+        {/* Google AdSense Header Script & Account Verification.
+            Publisher aligned to ads.txt (pub-9602707669345879) on 2026-12-02
+            when ads were re-enabled; the old ca-pub-1947021380591070 did not
+            match ads.txt, so AdSense could not serve against it. */}
         {ADS_ENABLED && (
           <script
             async
-            src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1947021380591070"
+            src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9602707669345879"
             crossOrigin="anonymous"
           ></script>
         )}
-        <meta name="google-adsense-account" content="ca-pub-1947021380591070" />
+        <meta name="google-adsense-account" content="ca-pub-9602707669345879" />
         <meta name="google-site-verification" content="BjEe0IX0Cm89CYnoYPpnL1BzBcjm_Ylp1WGNL5SWLxQ" />
         <meta name="msvalidate.01" content="2A730A2FAF8DA672C0BDBCC548BEB4FA" />
         <meta name="yandex-verification" content="c10c080b970b1180" />
