@@ -68,18 +68,10 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark">
       <head>
-        {/* Google AdSense Header Script & Account Verification.
-            Publisher aligned to ads.txt (pub-9602707669345879) on 2026-12-02
-            when ads were re-enabled; the old ca-pub-1947021380591070 did not
-            match ads.txt, so AdSense could not serve against it. */}
-        {ADS_ENABLED && (
-          <script
-            async
-            src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9602707669345879"
-            crossOrigin="anonymous"
-          ></script>
-        )}
-        <meta name="google-adsense-account" content="ca-pub-9602707669345879" />
+        {/* Google AdSense header script removed 2026-12-02 at the owner's
+            request ("sirf AdSense script hatao"). AdUnit banner slots and the
+            Bauval unit stay on via ADS_ENABLED. ads.txt still carries the
+            pub-9602707669345879 line. */}
         <meta name="google-site-verification" content="BjEe0IX0Cm89CYnoYPpnL1BzBcjm_Ylp1WGNL5SWLxQ" />
         <meta name="msvalidate.01" content="2A730A2FAF8DA672C0BDBCC548BEB4FA" />
         <meta name="yandex-verification" content="c10c080b970b1180" />
