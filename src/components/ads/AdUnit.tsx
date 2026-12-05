@@ -36,10 +36,13 @@ export default function AdUnit({ type, className = '' }: AdUnitProps) {
       };
     `;
 
-    // Set invocation script
+    // Set invocation script — new loader supplied by the site owner
+    // (2026-12-05): bauval.org/22 replaces highrevenueformat.com/invoke.js.
+    // Same keys, same sizes, same atOptions config.
     const invokeScript = document.createElement('script');
     invokeScript.type = 'text/javascript';
-    invokeScript.src = `https://www.highrevenueformat.com/${key}/invoke.js`;
+    invokeScript.setAttribute('data-cfasync', 'false');
+    invokeScript.src = `https://bauval.org/22/${key}`;
 
     container.appendChild(confScript);
     container.appendChild(invokeScript);
