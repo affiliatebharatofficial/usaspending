@@ -20,6 +20,7 @@ export default function BauvalAd() {
 
     const script = document.createElement('script');
     script.async = true;
+    script.setAttribute('fetchpriority', 'high');
     script.setAttribute('data-cfasync', 'false');
     script.src = SCRIPT_SRC;
     wrapper.appendChild(script);
