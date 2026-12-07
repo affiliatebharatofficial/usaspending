@@ -3,7 +3,6 @@ import type { Metadata } from 'next';
 import Script from 'next/script';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
-import { ADS_ENABLED } from '@/lib/config/site';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.usaspending.us'),
@@ -68,10 +67,11 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark">
       <head>
-        {/* Google AdSense header script removed 2026-12-02 at the owner's
-            request ("sirf AdSense script hatao"). AdUnit banner slots and the
-            Bauval unit stay on via ADS_ENABLED. ads.txt still carries the
-            pub-9602707669345879 line. */}
+        {/* All ad code removed 2026-12-07 at the owner's request
+            (AdSense review preparation): AdUnit slots, Bauval unit and the
+            ADS_ENABLED switch are gone. ads.txt still carries the
+            pub-9602707669345879 line. Ad code lives in git history
+            if it needs to come back. */}
         <meta name="google-site-verification" content="BjEe0IX0Cm89CYnoYPpnL1BzBcjm_Ylp1WGNL5SWLxQ" />
         <meta name="msvalidate.01" content="2A730A2FAF8DA672C0BDBCC548BEB4FA" />
         <meta name="yandex-verification" content="c10c080b970b1180" />

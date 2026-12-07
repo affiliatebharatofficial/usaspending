@@ -1,8 +1,3 @@
-// Master ads switch — re-enabled 2026-12-02 at the owner's request.
-// Flip to `false` to turn all ads off at once (AdSense header script, AdUnit
-// slots, and the Bauval unit); no code needs to be removed anywhere.
-export const ADS_ENABLED = true;
-
 export const SITE_CONFIG = {
   name: 'USA Spending',
   domain: 'usaspending.us',
