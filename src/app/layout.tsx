@@ -69,9 +69,12 @@ export default function RootLayout({
       <head>
         {/* All ad code removed 2026-12-07 at the owner's request
             (AdSense review preparation): AdUnit slots, Bauval unit and the
-            ADS_ENABLED switch are gone. ads.txt still carries the
-            pub-9602707669345879 line. Ad code lives in git history
-            if it needs to come back. */}
+            ADS_ENABLED switch are gone. ads.txt carries pub-1947021380591070.
+            google-adsense-account meta added 2026-12-07 at the owner's
+            request with ca-pub-9602707669345879 — NOTE: this differs from
+            the ads.txt pub ID; align both to the same account once the
+            owner confirms which one is live. */}
+        <meta name="google-adsense-account" content="ca-pub-9602707669345879" />
         <meta name="google-site-verification" content="BjEe0IX0Cm89CYnoYPpnL1BzBcjm_Ylp1WGNL5SWLxQ" />
         <meta name="msvalidate.01" content="2A730A2FAF8DA672C0BDBCC548BEB4FA" />
         <meta name="yandex-verification" content="c10c080b970b1180" />
