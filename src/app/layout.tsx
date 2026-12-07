@@ -67,14 +67,17 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark">
       <head>
-        {/* All ad code removed 2026-12-07 at the owner's request
+        {/* All ad units removed 2026-12-07 at the owner's request
             (AdSense review preparation): AdUnit slots, Bauval unit and the
             ADS_ENABLED switch are gone. ads.txt carries pub-1947021380591070.
-            google-adsense-account meta added 2026-12-07 at the owner's
-            request with ca-pub-9602707669345879 — NOTE: this differs from
-            the ads.txt pub ID; align both to the same account once the
-            owner confirms which one is live. */}
+            google-adsense-account meta added 2026-12-07 with
+            ca-pub-9602707669345879, AdSense script added same evening with
+            ca-pub-2792598457581530 — NOTE: three different pub IDs are now
+            on the site (ads.txt, meta, script); all three must be the same
+            account for AdSense. Align once the owner confirms which one
+            is live. */}
         <meta name="google-adsense-account" content="ca-pub-9602707669345879" />
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2792598457581530" crossOrigin="anonymous"></script>
         <meta name="google-site-verification" content="BjEe0IX0Cm89CYnoYPpnL1BzBcjm_Ylp1WGNL5SWLxQ" />
         <meta name="msvalidate.01" content="2A730A2FAF8DA672C0BDBCC548BEB4FA" />
         <meta name="yandex-verification" content="c10c080b970b1180" />
