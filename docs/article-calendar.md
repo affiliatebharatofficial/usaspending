@@ -46,7 +46,7 @@ Format: `- [ ] slug | Title | target keyword | pillar`
 - [x] federal-spending-washington | Federal Spending in Washington: Dams, Naval Bases, and Tech | federal spending in washington | State Spotlights — 2026-11-28
 - [x] federal-spending-massachusetts | Federal Spending in Massachusetts: Universities and Biotech | federal spending in massachusetts | State Spotlights — 2026-12-01
 - [x] federal-spending-colorado | Federal Spending in Colorado: Space Command and Public Lands | federal spending in colorado | State Spotlights — 2026-12-04
-- [ ] federal-spending-arizona | Federal Spending in Arizona: Border, Bases, and Water | federal spending in arizona | State Spotlights
+- [x] federal-spending-arizona | Federal Spending in Arizona: Border, Bases, and Water | federal spending in arizona | State Spotlights — 2026-12-07
 - [ ] what-is-sequestration | Sequestration, Explained: Automatic Budget Cuts | what is sequestration | Explainers
 - [ ] how-does-treasury-borrow-money | How the Treasury Borrows Money: Bills, Notes, and Bonds | how does the us treasury borrow money | Explainers
 - [ ] what-is-baseline-budgeting | Baseline Budgeting: Why "Cuts" Usually Mean Smaller Increases | baseline budgeting explained | Explainers
@@ -110,3 +110,4 @@ Format: `- [ ] slug | Title | target keyword | pillar`
 - 2026-11-28: Federal Spending in Washington: Tankers, Submarines, and Dams — https://www.usaspending.us/blog/federal-spending-washington
 - 2026-12-01: Federal Spending in Massachusetts: Universities and Biotech — https://www.usaspending.us/blog/federal-spending-massachusetts
 - 2026-12-04: Federal Spending in Colorado: Space Command and Public Lands — https://www.usaspending.us/blog/federal-spending-colorado
+- 2026-12-07: Federal Spending in Arizona: Border, Bases, and Water — https://www.usaspending.us/blog/federal-spending-arizona
