@@ -47,6 +47,7 @@ import { data as federalSpendingWashington } from './content/federalSpendingWash
 import { data as federalSpendingMassachusetts } from './content/federalSpendingMassachusetts';
 import { data as federalSpendingColorado } from './content/federalSpendingColorado';
 import { data as federalSpendingArizona } from './content/federalSpendingArizona';
+import { data as whatIsSequestration } from './content/whatIsSequestration';
 
 export const BLOG_ARTICLES: ArticleData[] = [
   usDebtInterestVsDefenseSpending,
@@ -89,6 +90,7 @@ export const BLOG_ARTICLES: ArticleData[] = [
   federalSpendingMassachusetts,
   federalSpendingColorado,
   federalSpendingArizona,
+  whatIsSequestration,
 ];
 
 export function getArticleBySlug(slug: string): ArticleData | undefined {
