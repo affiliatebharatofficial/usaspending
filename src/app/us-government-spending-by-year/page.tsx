@@ -79,7 +79,7 @@ export default function SpendingByYearPage() {
                 >
                   <td className="py-3.5 font-sans font-bold text-slate-900">
                     FY {row.year} {row.year === CURRENT_FISCAL_YEAR && <span className="text-[10px] text-blue-700 font-normal">(Current)</span>}{' '}
-                    {row.isPartial && <span className="text-[10px] text-amber-700 font-normal">FYTD (through Oct 31, 2026)</span>}
+                    {row.isPartial && <span className="text-[10px] text-amber-700 font-normal">FYTD (through Nov 30, 2026)</span>}
                   </td>
                   <td className="py-3.5 text-right font-extrabold text-blue-900 numeral-tabular">
                     {formatCurrency(row.spending || row.totalSpending || 0, true)}

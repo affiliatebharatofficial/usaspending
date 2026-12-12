@@ -193,7 +193,7 @@ export default function SpendingBreakdownCalculatorPage() {
         sourceUrl="https://www.usaspending.gov"
         metric="Illustrative Proportional Category Share ($)"
         formula={`Category Allocation = (Category FY Outlays ÷ Total Federal Outlays) × Entered Dollar Amount`}
-        example={`Entering $10,000 against FY2027 FYTD outlays: Social Security (18.46%) = $1,846; Defense (16.67%) = $1,667; Medicare (22.00%) = $2,200.`}
+        example={`Entering $10,000 against FY2027 FYTD outlays: Social Security (21.70%) = $2,170; Defense (15.67%) = $1,567; Medicare (15.32%) = $1,532.`}
         limitations="This calculation provides an illustrative mathematical partition. The federal government does not dedicate individual tax receipts to specific categories in this direct mechanical manner."
         represents="An illustrative mathematical division showing how any input amount would partition if split in direct ratio to official federal budget function outlays."
         doesNotRepresent="Actual dedicated escrow accounts, citizen tax returns, or ring-fenced municipal tax allocations."

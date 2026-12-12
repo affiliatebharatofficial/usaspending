@@ -145,7 +145,7 @@ export default function SpendingByYearPage() {
             </h2>
             {selectedData.isPartial && (
               <p className="text-[11px] text-amber-700 font-semibold">
-                FY {selectedYear} is a partial year (FYTD through October 31, 2026) — comparisons against a full fiscal year are not like-for-like.
+                FY {selectedYear} is a partial year (FYTD through November 30, 2026) — comparisons against a full fiscal year are not like-for-like.
               </p>
             )}
           </div>

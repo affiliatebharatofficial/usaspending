@@ -81,7 +81,7 @@ export default function CalculatorHubPage() {
     },
     {
       question: 'How does the Main Government Spending Calculator work?',
-      answer: 'By entering any custom dollar amount, the calculator divides the figure by total U.S. federal outlays ($773.00 Billion (FY2027 FYTD) in FY2027) to compute the exact percentage share and equivalent rate velocity.',
+      answer: 'By entering any custom dollar amount, the calculator divides the figure by total U.S. federal outlays ($1,312.68 Billion (FY2027 FYTD) in FY2027) to compute the exact percentage share and equivalent rate velocity.',
     },
     {
       question: 'What is the formula used for per-capita spending calculations?',
@@ -174,10 +174,10 @@ export default function CalculatorHubPage() {
 
         <div className="space-y-4 text-xs text-slate-700 leading-relaxed max-w-4xl">
           <p>
-            Understanding federal government spending requires converting multi-trillion dollar outlays into scales that human minds can easily contextualize. In Fiscal Year 2027, total U.S. federal government spending reaches approximately <strong>$773.00 Billion (FY2027 FYTD: $773,003,666,480)</strong>. Because numbers of this magnitude can be difficult to interpret, our <strong>Interactive Budget Calculator Suite</strong> provides mathematical models that break down annual federal outlays into time, percentage, and per-resident metrics.
+            Understanding federal government spending requires converting multi-trillion dollar outlays into scales that human minds can easily contextualize. In Fiscal Year 2027, total U.S. federal government spending reaches approximately <strong>$1,312.68 Billion (FY2027 FYTD: $1,312,680,832,203)</strong>. Because numbers of this magnitude can be difficult to interpret, our <strong>Interactive Budget Calculator Suite</strong> provides mathematical models that break down annual federal outlays into time, percentage, and per-resident metrics.
           </p>
           <p>
-            The suite includes eight specialized tools designed for citizens, policy researchers, journalists, and financial analysts. For instance, the <strong>Spending Rate Calculator</strong> converts annual outlays into exact time rates: at $773.00 Billion (FY2027 FYTD), the federal government spends roughly <strong>$24.94 Billion per day</strong>, <strong>$1.04 Billion per hour</strong>, <strong>$17.32 Million per minute</strong>, and <strong>$288,607 every single second</strong>.
+            The suite includes eight specialized tools designed for citizens, policy researchers, journalists, and financial analysts. For instance, the <strong>Spending Rate Calculator</strong> converts annual outlays into exact time rates: at $1,312.68 Billion (FY2027 FYTD), the federal government spends roughly <strong>$21.52 Billion per day</strong>, <strong>$896.64 Million per hour</strong>, <strong>$14.94 Million per minute</strong>, and <strong>$249,067 every single second</strong>.
           </p>
           <p>
             Similarly, the <strong>Per Capita Calculator</strong> combines state population baselines from the U.S. Census Bureau with official federal prime contract and assistance awards from USAspending.gov to compute geographic per-resident ratios. The <strong>Amount-to-Time Calculator</strong> enables users to enter any custom dollar figure—such as a $1 Billion infrastructure project—and discover that it represents approximately 58 minutes of total U.S. federal spending velocity.

@@ -260,10 +260,10 @@ export default function ExplorerPage() {
 
         <div className="space-y-4 text-xs text-slate-700 leading-relaxed max-w-4xl">
           <p>
-            The <strong>Advanced U.S. Spending Explorer</strong> provides an interactive data tree designed for deep research into the United States Federal Budget. In Fiscal Year 2027, total reported federal outlays reach <strong>$773.00 Billion (FY2027 FYTD: $773,003,666,480)</strong>, spanning tens of thousands of federal programs, grants, and prime procurement contracts.
+            The <strong>Advanced U.S. Spending Explorer</strong> provides an interactive data tree designed for deep research into the United States Federal Budget. In Fiscal Year 2027, total reported federal outlays reach <strong>$1,312.68 Billion (FY2027 FYTD: $1,312,680,832,203)</strong>, spanning tens of thousands of federal programs, grants, and prime procurement contracts.
           </p>
           <p>
-            Using the Explorer, users can apply filter criteria by <strong>Fiscal Year (FY2020 - FY2027)</strong>, <strong>Financial Metric Type (Outlays vs Obligations)</strong>, <strong>Functional Category</strong>, and <strong>Executive Agency</strong>. For instance, filtering by Defense & Military isolates $128.9 Billion in outlays, revealing sub-allocations for military operations, procurement, research, and personnel.
+            Using the Explorer, users can apply filter criteria by <strong>Fiscal Year (FY2020 - FY2027)</strong>, <strong>Financial Metric Type (Outlays vs Obligations)</strong>, <strong>Functional Category</strong>, and <strong>Executive Agency</strong>. For instance, filtering by Defense & Military isolates $205.6 Billion in outlays, revealing sub-allocations for military operations, procurement, research, and personnel.
           </p>
           <p>
             All data presented in the Explorer is synchronized with official REST API feeds from USAspending.gov and verified Treasury monthly statements. This tool enables citizens, researchers, and journalists to track public funds with complete transparency.

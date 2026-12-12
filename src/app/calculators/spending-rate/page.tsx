@@ -35,11 +35,11 @@ export default function SpendingRateCalculatorPage() {
     },
     {
       question: 'Does this calculator display live bank wire transfers?',
-      answer: 'No. The spending rates represent an estimated mathematical velocity derived from reported government outlays on USAspending.gov across the fiscal year to date (31 days for FY2027).',
+      answer: 'No. The spending rates represent an estimated mathematical velocity derived from reported government outlays on USAspending.gov across the fiscal year to date (61 days for FY2027).',
     },
     {
       question: 'What is the current total federal spending rate in FY2027?',
-      answer: 'At FY2027 outlays of $773.00 Billion (FYTD, through October 31, 2026), the U.S. Federal Government spends approximately $24.94 Billion per day, $1.04 Billion per hour, $17.32 Million per minute, and $288,607 per second.',
+      answer: 'At FY2027 outlays of $1,312.68 Billion (FYTD, through November 30, 2026), the U.S. Federal Government spends approximately $21.52 Billion per day, $896.64 Million per hour, $14.94 Million per minute, and $249,067 per second.',
     },
     {
       question: 'Why does leap year status affect the calculation?',
@@ -47,7 +47,7 @@ export default function SpendingRateCalculatorPage() {
     },
     {
       question: 'How does spending rate velocity compare across major departments?',
-      answer: 'Major departments like the Department of Defense disburse funds at a rate of roughly $4.16 Billion per day ($48,118/sec), whereas smaller agencies operate at lower rate velocities.',
+      answer: 'Major departments like the Department of Defense disburse funds at a rate of roughly $3.37 Billion per day ($39,020/sec), whereas smaller agencies operate at lower rate velocities.',
     },
     {
       question: 'Can I calculate rates for custom budget figures?',

@@ -14,7 +14,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'U.S. Federal Government Spending Overview — FY2027 Outlays Profile (FYTD)',
-  description: 'Explore U.S. federal government spending in FY2027 ($773.00 Billion outlays FYTD, through October 31, 2026). Live spending clock, pie charts, agency outlays, and category breakdowns.',
+  description: 'Explore U.S. federal government spending in FY2027 ($1,312.68 Billion outlays FYTD, through November 30, 2026). Live spending clock, pie charts, agency outlays, and category breakdowns.',
   alternates: {
     canonical: 'https://www.usaspending.us/spending',
   },

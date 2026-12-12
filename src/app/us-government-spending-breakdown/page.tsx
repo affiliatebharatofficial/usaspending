@@ -36,7 +36,7 @@ export default function SpendingBreakdownPage() {
           U.S. Government Spending Breakdown
         </h1>
         <p className="text-sm text-slate-300">
-          Comprehensive breakdown of America's $773.00 Billion federal budget outlays (FY2027 FYTD) for Fiscal Year {CURRENT_FISCAL_YEAR}.
+          Comprehensive breakdown of America's $1,312.68 Billion federal budget outlays (FY2027 FYTD) for Fiscal Year {CURRENT_FISCAL_YEAR}.
         </p>
       </div>
 

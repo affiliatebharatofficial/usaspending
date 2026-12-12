@@ -32,7 +32,7 @@ export default function MainCalculatorPage() {
   const faqs = [
     {
       question: 'How is the percentage of federal spending calculated?',
-      answer: 'The entered dollar amount is divided by total FY2027 federal outlays ($773.00 Billion (FY2027 FYTD)) and multiplied by 100.',
+      answer: 'The entered dollar amount is divided by total FY2027 federal outlays ($1,312.68 Billion (FY2027 FYTD)) and multiplied by 100.',
     },
     {
       question: 'Is this live government spending?',
@@ -152,13 +152,13 @@ export default function MainCalculatorPage() {
       <CalculatorMethodologyBox
         calculatorName="Main Government Spending Calculator"
         metric="Share of Federal Outlays (%) & Spending Velocity Equivalents"
-        formula={`Percentage Share (%) = (Entered Dollar Amount ÷ Total Federal Outlays FY2027 [$773.00B (FY2027 FYTD)]) × 100\nDaily Rate Equivalent = Entered Dollar Amount ÷ 365 Days`}
-        example={`Entering $1,000,000,000 ($1B): (1,000,000,000 ÷ 773,003,666,480) × 100 = 0.1294% of total federal outlays to date. Daily equivalent = $2,739,726/day.`}
-        limitations="Total federal outlays baseline is $773.00 Billion for FY2027 (FYTD, through October 31, 2026) as reported by the U.S. Treasury Monthly Treasury Statement. Rate calculations represent continuous mathematical averages across 31 elapsed days and do not represent live electronic bank wire disbursements."
-        represents="The mathematical proportion of your entered dollar amount relative to total U.S. Federal Government outlays ($773.00 Billion (FY2027 FYTD) in FY2027), along with linear daily rate conversions."
+        formula={`Percentage Share (%) = (Entered Dollar Amount ÷ Total Federal Outlays FY2027 [$1,312.68B (FY2027 FYTD)]) × 100\nDaily Rate Equivalent = Entered Dollar Amount ÷ 365 Days`}
+        example={`Entering $1,000,000,000 ($1B): (1,000,000,000 ÷ 1,312,680,832,203) × 100 = 0.0762% of total federal outlays to date. Daily equivalent = $2,739,726/day.`}
+        limitations="Total federal outlays baseline is $1,312.68 Billion for FY2027 (FYTD, through November 30, 2026) as reported by the U.S. Treasury Monthly Treasury Statement. Rate calculations represent continuous mathematical averages across 61 elapsed days and do not represent live electronic bank wire disbursements."
+        represents="The mathematical proportion of your entered dollar amount relative to total U.S. Federal Government outlays ($1,312.68 Billion (FY2027 FYTD) in FY2027), along with linear daily rate conversions."
         doesNotRepresent="An individual taxpayer's personal tax contribution, money received by citizens, or a live bank transfer occurring in real time."
         pageUrl="/calculator"
-        dataPoint="Total Federal Outlays ($773.00B (FY2027 FYTD))"
+        dataPoint="Total Federal Outlays ($1,312.68B (FY2027 FYTD))"
       />
 
       <CalculatorFAQ faqs={faqs} />

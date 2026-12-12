@@ -34,7 +34,7 @@ export default function CompareOverviewPage() {
     },
     {
       question: 'How are category comparisons calculated (e.g. Defense vs. Education)?',
-      answer: 'Category comparisons measure relative percentage shares of the total $773.00 Billion (FY2027 FYTD) federal budget, net dollar differences, hourly disbursement rates, and primary administering agencies.',
+      answer: 'Category comparisons measure relative percentage shares of the total $1,312.68 Billion (FY2027 FYTD) federal budget, net dollar differences, hourly disbursement rates, and primary administering agencies.',
     },
     {
       question: 'How are prime contractor comparisons calculated (e.g. Lockheed Martin vs. Boeing)?',
@@ -115,7 +115,7 @@ export default function CompareOverviewPage() {
             The <strong>U.S. Spending Comparison Engine</strong> provides comparative analytical models designed to contrast federal government spending across states, budget functions, executive departments, and defense industrial contractors.
           </p>
           <p>
-            Evaluating spending side-by-side reveals critical fiscal insights. For instance, comparing <strong>California ($14.3 Billion) versus Texas ($12.4 Billion)</strong> highlights distinct population baselines and prime contract distributions, while comparing <strong>Defense & Military ($128.9 Billion) versus Education & Training ($13.7 Billion)</strong> demonstrates how federal resources are split between national security and domestic human capital.
+            Evaluating spending side-by-side reveals critical fiscal insights. For instance, comparing <strong>California ($24.2 Billion) versus Texas ($21.1 Billion)</strong> highlights distinct population baselines and prime contract distributions, while comparing <strong>Defense & Military ($205.6 Billion) versus Education & Training ($22.7 Billion)</strong> demonstrates how federal resources are split between national security and domestic human capital.
           </p>
           <p>
             Similarly, comparing major defense contractors such as <strong>Lockheed Martin ($48.5 Billion) versus Boeing ($32.1 Billion)</strong> illuminates prime contractor market share, contract vehicle types, and state-level place-of-performance allocations. All comparison models rely strictly on official, non-partisan datasets sourced from USAspending.gov.

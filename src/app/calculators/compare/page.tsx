@@ -52,7 +52,7 @@ export default function CompareCalculatorPage() {
     },
     {
       question: 'How does Defense spending compare to Education spending?',
-      answer: 'In FY2027 (FYTD through October 31, 2026), Defense & Military outlays ($128.9 Billion) are approximately 9.39 times larger than Education & Training outlays ($13.7 Billion).',
+      answer: 'In FY2027 (FYTD through November 30, 2026), Defense & Military outlays ($205.6 Billion) are approximately 9.05 times larger than Education & Training outlays ($22.7 Billion).',
     },
     {
       question: 'Can I export the side-by-side comparison data?',
