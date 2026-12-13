@@ -48,7 +48,7 @@ Format: `- [ ] slug | Title | target keyword | pillar`
 - [x] federal-spending-colorado | Federal Spending in Colorado: Space Command and Public Lands | federal spending in colorado | State Spotlights — 2026-12-04
 - [x] federal-spending-arizona | Federal Spending in Arizona: Border, Bases, and Water | federal spending in arizona | State Spotlights — 2026-12-07
 - [x] what-is-sequestration | Sequestration, Explained: Automatic Budget Cuts | what is sequestration | Explainers — 2026-12-10
-- [ ] how-does-treasury-borrow-money | How the Treasury Borrows Money: Bills, Notes, and Bonds | how does the us treasury borrow money | Explainers
+- [x] how-does-treasury-borrow-money | How the Treasury Borrows Money: Bills, Notes, and Bonds | how does the us treasury borrow money | Explainers — 2026-12-13
 - [ ] what-is-baseline-budgeting | Baseline Budgeting: Why "Cuts" Usually Mean Smaller Increases | baseline budgeting explained | Explainers
 - [ ] continuing-resolution-explained | Continuing Resolutions: How the Government Avoids Shutdowns | what is a continuing resolution | Explainers
 - [ ] how-federal-grants-work | Federal Grants, Explained: Who Gets the Money | how do federal grants work | Explainers
@@ -112,3 +112,4 @@ Format: `- [ ] slug | Title | target keyword | pillar`
 - 2026-12-04: Federal Spending in Colorado: Space Command and Public Lands — https://www.usaspending.us/blog/federal-spending-colorado
 - 2026-12-07: Federal Spending in Arizona: Border, Bases, and Water — https://www.usaspending.us/blog/federal-spending-arizona
 - 2026-12-10: Sequestration, Explained: Automatic Budget Cuts — https://www.usaspending.us/blog/what-is-sequestration
+- 2026-12-13: How the Treasury Borrows Money: Bills, Notes, Bonds — https://www.usaspending.us/blog/how-does-treasury-borrow-money
