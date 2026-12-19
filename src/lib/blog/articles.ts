@@ -50,6 +50,7 @@ import { data as federalSpendingArizona } from './content/federalSpendingArizona
 import { data as whatIsSequestration } from './content/whatIsSequestration';
 import { data as howDoesTreasuryBorrowMoney } from './content/howDoesTreasuryBorrowMoney';
 import { data as continuingResolutionExplained } from './content/continuingResolutionExplained';
+import { data as whatIsBaselineBudgeting } from './content/whatIsBaselineBudgeting';
 
 export const BLOG_ARTICLES: ArticleData[] = [
   usDebtInterestVsDefenseSpending,
@@ -95,6 +96,7 @@ export const BLOG_ARTICLES: ArticleData[] = [
   whatIsSequestration,
   howDoesTreasuryBorrowMoney,
   continuingResolutionExplained,
+  whatIsBaselineBudgeting,
 ];
 
 export function getArticleBySlug(slug: string): ArticleData | undefined {

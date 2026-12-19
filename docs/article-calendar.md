@@ -50,7 +50,7 @@ Format: `- [ ] slug | Title | target keyword | pillar`
 - [x] what-is-sequestration | Sequestration, Explained: Automatic Budget Cuts | what is sequestration | Explainers — 2026-12-10
 - [x] how-does-treasury-borrow-money | How the Treasury Borrows Money: Bills, Notes, and Bonds | how does the us treasury borrow money | Explainers — 2026-12-13
 - [x] continuing-resolution-explained | Continuing Resolutions: How the Government Avoids Shutdowns | what is a continuing resolution | Explainers — 2026-12-16 (trend-first swap ahead of baseline budgeting, 15 Dec): H.R. 1520 signed 12 Dec, 10 of 12 bills on stopgap through 19 Mar 2027, 2 full-year; published as "Continuing Resolutions: How Shutdowns Are Avoided".
-- [ ] what-is-baseline-budgeting | Baseline Budgeting: Why "Cuts" Usually Mean Smaller Increases | baseline budgeting explained | Explainers
+- [x] what-is-baseline-budgeting | Baseline Budgeting: Why "Cuts" Usually Mean Smaller Increases | baseline budgeting explained | Explainers — 2026-12-19 (trend: CBO Dec 10 Options for Reducing the Deficit, 64 options scored vs Feb 2026 baseline)
 - [ ] how-federal-grants-work | Federal Grants, Explained: Who Gets the Money | how do federal grants work | Explainers
 - [ ] what-is-paygo-budget-rule | PAYGO, Explained: The Rule That New Spending Must Be Paid For | what is paygo budget rule | Explainers
 - [ ] interest-payments-vs-medicare | Interest vs. Medicare: Which Costs More? | interest payments vs medicare spending | Comparisons
@@ -114,3 +114,4 @@ Format: `- [ ] slug | Title | target keyword | pillar`
 - 2026-12-10: Sequestration, Explained: Automatic Budget Cuts — https://www.usaspending.us/blog/what-is-sequestration
 - 2026-12-13: How the Treasury Borrows Money: Bills, Notes, Bonds — https://www.usaspending.us/blog/how-does-treasury-borrow-money
 - 2026-12-16: Continuing Resolutions: How Shutdowns Are Avoided — https://www.usaspending.us/blog/continuing-resolution-explained
+- 2026-12-19: Baseline Budgeting Explained: Why 'Cuts' Grow — https://www.usaspending.us/blog/what-is-baseline-budgeting
